@@ -1,0 +1,173 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": true,
+    "excludeCatalogJson": false,
+    "excludeViewerData": false,
+    "excludeGitManagement": false
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-23T23:02:18.590+09:00",
+      "bytes": 5298777422
+    },
+    {
+      "timestamp": "2026-12-23T23:18:16.232+09:00",
+      "bytes": 5298777422
+    },
+    {
+      "timestamp": "2026-12-23T23:43:06.562+09:00",
+      "bytes": 5298777422
+    }
+  ],
+  "history_limit": 10,
+  "over1GB": true,
+  "splitTier": "region_15_blocks",
+  "pagedDatasets": {},
+  "region_blocks": {
+    "hokkaido": [
+      "01"
+    ],
+    "tohoku_north": [
+      "02",
+      "03",
+      "05"
+    ],
+    "tohoku_south": [
+      "04",
+      "06",
+      "07"
+    ],
+    "kanto_north": [
+      "08",
+      "09",
+      "10"
+    ],
+    "kanto_south": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "hokuriku": [
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "koshinetsu": [
+      "19",
+      "20"
+    ],
+    "tokai": [
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "kansai_north": [
+      "25",
+      "26",
+      "28"
+    ],
+    "kansai_south": [
+      "27",
+      "29",
+      "30"
+    ],
+    "sanin": [
+      "31",
+      "32"
+    ],
+    "sanyo": [
+      "33",
+      "34",
+      "35"
+    ],
+    "shikoku": [
+      "36",
+      "37",
+      "38",
+      "39"
+    ],
+    "kyushu_north": [
+      "40",
+      "41",
+      "42",
+      "44"
+    ],
+    "kyushu_south": [
+      "43",
+      "45",
+      "46",
+      "47"
+    ]
+  },
+  "paths": {
+    "hokkaido": {
+      "relPath": "../ksj_raw_pmtiles_A31a_hokkaido",
+      "bytes": 603830570
+    },
+    "tohoku_north": {
+      "relPath": "../ksj_raw_pmtiles_A31a_tohoku_north",
+      "bytes": 277563647
+    },
+    "tohoku_south": {
+      "relPath": "../ksj_raw_pmtiles_A31a_tohoku_south",
+      "bytes": 409461952
+    },
+    "kanto_north": {
+      "relPath": "../ksj_raw_pmtiles_A31a_kanto_north",
+      "bytes": 457544443
+    },
+    "kanto_south": {
+      "relPath": "../ksj_raw_pmtiles_A31a_kanto_south",
+      "bytes": 641248674
+    },
+    "hokuriku": {
+      "relPath": "../ksj_raw_pmtiles_A31a_hokuriku",
+      "bytes": 658814004
+    },
+    "koshinetsu": {
+      "relPath": "../ksj_raw_pmtiles_A31a_koshinetsu",
+      "bytes": 158606185
+    },
+    "tokai": {
+      "relPath": "../ksj_raw_pmtiles_A31a_tokai",
+      "bytes": 550004810
+    },
+    "kansai_north": {
+      "relPath": "../ksj_raw_pmtiles_A31a_kansai_north",
+      "bytes": 331230201
+    },
+    "kansai_south": {
+      "relPath": "../ksj_raw_pmtiles_A31a_kansai_south",
+      "bytes": 196776724
+    },
+    "sanin": {
+      "relPath": "../ksj_raw_pmtiles_A31a_sanin",
+      "bytes": 73856391
+    },
+    "sanyo": {
+      "relPath": "../ksj_raw_pmtiles_A31a_sanyo",
+      "bytes": 240391427
+    },
+    "shikoku": {
+      "relPath": "../ksj_raw_pmtiles_A31a_shikoku",
+      "bytes": 182592651
+    },
+    "kyushu_north": {
+      "relPath": "../ksj_raw_pmtiles_A31a_kyushu_north",
+      "bytes": 326294643
+    },
+    "kyushu_south": {
+      "relPath": "../ksj_raw_pmtiles_A31a_kyushu_south",
+      "bytes": 190561100
+    }
+  },
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A31a\\paths.config.json"
+  }
+}
